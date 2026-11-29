@@ -25,6 +25,12 @@ h1 { margin-block: .25em; font-size: clamp(3.4rem, 6.6vw, 6.3rem); font-weight: 
 .download:hover { background: #ffe787; }
 .downloads { display: grid; justify-items: start; gap: .5rem; }
 .downloads .download { margin: 0; }
+#gameplay { padding-bottom: 2rem; }
+#gameplay h2 { margin-bottom: 1rem; }
+.clips { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 1.25rem; }
+.clips figure { margin: 0; }
+.clips video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.clips figcaption { margin-top: .4rem; font-weight: 650; }
 .content { padding-bottom: 3rem; }
 .content section { display: grid; grid-template-columns: 1fr 2.3fr; gap: 2.5rem; border-top: 1px solid var(--rule); padding-block: 2.1rem; }
 h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.04em; }

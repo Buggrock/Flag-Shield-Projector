@@ -2,7 +2,7 @@
 
 Carry the One True Flag to shield your squad, plant it, wave it, or throw it into a wall and grapple onto its shaft.
 
-[Mod page and controls](https://buggrock.github.io/Flag-Shield-Projector/) · [Release notes](https://github.com/Buggrock/Flag-Shield-Projector/releases/tag/v1.0.0)
+[Mod page and controls](https://buggrock.github.io/Flag-Shield-Projector/) · [Watch gameplay](https://buggrock.github.io/Flag-Shield-Projector/#gameplay) · [Release notes](https://github.com/Buggrock/Flag-Shield-Projector/releases/tag/v1.0.0)
 
 Choose the ZIP for your HellForge version.
 
