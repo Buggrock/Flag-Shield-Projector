@@ -15,7 +15,7 @@ nav { gap: clamp(.75rem, 2.5vw, 2rem); font-size: .93rem; }
 nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .hero { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 4%; padding-block: clamp(2.5rem, 6vw, 5rem); }
 .poster { width: 100%; height: auto; display: block; background: #000; }
-.edition, .fileinfo, kbd { font-family: "IBM Plex Mono", Consolas, monospace; }
+.edition, kbd { font-family: "IBM Plex Mono", Consolas, monospace; }
 .edition { font-size: .78rem; color: var(--gold); letter-spacing: .09em; text-transform: uppercase; }
 .edition span { color: var(--muted); margin-inline: .35rem; }
 h1, h2 { font-family: "Barlow Condensed", "Arial Narrow", "Segoe UI", sans-serif; margin: 0; }
@@ -23,7 +23,8 @@ h1 { margin-block: .25em; font-size: clamp(3.4rem, 6.6vw, 6.3rem); font-weight: 
 .lede { max-width: 41ch; font-size: clamp(1.04rem, 1.5vw, 1.2rem); color: var(--muted); }
 .download { display: inline-flex; align-items: center; gap: .65rem; margin: .6rem .6rem .5rem 0; padding: .66rem 1.1rem; font-weight: 750; background: var(--gold); color: #161710; text-decoration: none; }
 .download:hover { background: #ffe787; }
-.fileinfo { font-size: .78rem; color: var(--muted); white-space: nowrap; }
+.downloads { display: grid; justify-items: start; gap: .5rem; }
+.downloads .download { margin: 0; }
 .content { padding-bottom: 3rem; }
 .content section { display: grid; grid-template-columns: 1fr 2.3fr; gap: 2.5rem; border-top: 1px solid var(--rule); padding-block: 2.1rem; }
 h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.04em; }
