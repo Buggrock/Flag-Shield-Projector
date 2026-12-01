@@ -11,9 +11,9 @@ Choose the ZIP for your HellForge version.
 
 In HellForge, enable Bingus Shared Loader and HD2Runtime 0.50.1 or later. Under **Mods → Add mods…**, select the release ZIP. Check that **Flag Shield Projector 1.1.0** is enabled. For co-op, use the same HellForge version, mod ZIP, and dependencies on every PC.
 
-Enable **Mod Options Menu** in the **Vanilla Plus Megapack** and open **MODS → Flag Shield Projector**. You can toggle the shield, throwing, grappling, and each of the seven aura passives. All ten features default to on, including when you play without the menu.
+Enable **Mod Options Menu** in the **Vanilla Plus Megapack** and open **MODS → Flag Shield Projector**. You can toggle the shield, throwing, grappling, and each of the seven aura passives. **Require two divers for aura buffs** is on by default. Turn it off before a call-in to let a lone diver receive that flag’s enabled passives within 15 m, in solo or co-op. Without the menu, all features are enabled and the two-diver rule applies.
 
-Press **Apply** before calling in a flag. Each flag keeps its caller’s choices when another diver picks it up or reconnects. Changing your options affects future call-ins. A flag with all ten switches off can still be planted and picked up. When two divers qualify for overlapping auras, they receive the enabled passives from both flags. Each bonus applies once.
+Press **Apply** before calling in a flag. Each flag keeps its caller’s choices when another diver picks it up or reconnects. Changing your options affects future call-ins. A flag with its shield, passives, throw, and grapple disabled can still be planted and picked up. Each flag checks its own headcount. A diver who qualifies for overlapping auras receives the enabled passives from each. Each bonus applies once.
 
 To rebind plant, wave, ready or cancel throw, charge and release, or grapple, enable **Mod Bindings Menu** in **Vanilla Plus Megapack**, then open **Controls → MODS → Flag Shield Projector**. The default controls work without the menu.
 
