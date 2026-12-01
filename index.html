@@ -11,18 +11,18 @@
 <body>
   <header><div class="wrap top">
     <a class="brand" href="#top"><span aria-hidden="true">⚑</span> Flag Shield Projector</a>
-    <nav aria-label="Page sections"><a href="#install">Install</a><a href="#controls">Controls</a><a href="#aura">Aura</a></nav>
+    <nav aria-label="Page sections"><a href="#install">Install</a><a href="#options">Options</a><a href="#controls">Controls</a><a href="#aura">Aura</a></nav>
   </div></header>
   <main id="top">
     <section class="hero wrap" aria-labelledby="title">
       <div class="intro">
-        <p class="edition">Mod v1.0.0 <span>/</span> Co-op</p>
+        <p class="edition">Mod v1.1.0 <span>/</span> Co-op</p>
         <h1 id="title">Flag Shield<br>Projector</h1>
         <p class="lede">Raise the One True Flag to shield your squad. Plant it to share seven armor passives, or throw it into a wall and grapple up to higher ground.</p>
         <p id="downloads">Choose your HellForge version.</p>
         <div class="downloads" role="group" aria-labelledby="downloads">
-          <a class="download" href="https://github.com/Buggrock/Flag-Shield-Projector/releases/download/v1.0.0/flag-shield-projector-1.0.0.zip"><span aria-hidden="true">↓</span> Download for HellForge 0.5</a>
-          <a class="download" href="https://github.com/Buggrock/Flag-Shield-Projector/releases/download/v1.0.0/flag-shield-projector-hf04-1.0.0.zip"><span aria-hidden="true">↓</span> Download for HellForge 0.4.0-beta</a>
+          <a class="download" href="https://github.com/Buggrock/Flag-Shield-Projector/releases/download/v1.1.0/flag-shield-projector-1.1.0.zip"><span aria-hidden="true">↓</span> Download for HellForge 0.5</a>
+          <a class="download" href="https://github.com/Buggrock/Flag-Shield-Projector/releases/download/v1.1.0/flag-shield-projector-hf04-1.1.0.zip"><span aria-hidden="true">↓</span> Download for HellForge 0.4.0-beta</a>
         </div>
       </div>
       <img class="poster" src="assets/flag-bearer.png" width="1414" height="1440" alt="A kneeling Helldiver raises the One True Flag." fetchpriority="high">
@@ -58,9 +58,16 @@
         <h2>Installation</h2>
         <ol>
           <li>Close the game. In HellForge, enable <strong>Bingus Shared Loader</strong> and <strong>HD2Runtime 0.50.1+</strong>. This release was tested with Bingus v20 on Windows game build 25480438.</li>
-          <li>Open <strong>Mods → Add mods…</strong> and select the downloaded ZIP. HellForge replaces an older copy automatically. Check that <strong>Flag Shield Projector 1.0.0</strong> is enabled.</li>
+          <li>Open <strong>Mods → Add mods…</strong> and select the downloaded ZIP. HellForge replaces an older copy automatically. Check that <strong>Flag Shield Projector 1.1.0</strong> is enabled.</li>
           <li>For co-op, use the same HellForge version, mod ZIP, and dependencies on each PC. Launch through HellForge and call down the <strong>CQC-1 One True Flag</strong>.</li>
         </ol>
+      </section>
+      <section id="options">
+        <h2>Flag options</h2>
+        <div>
+          <p>Enable <strong>Mod Options Menu</strong> in the <strong>Vanilla Plus Megapack</strong> and open <strong>MODS → Flag Shield Projector</strong>. You can toggle the shield, throwing, grappling, and each of the seven aura passives. All ten features default to on, including when you play without the menu.</p>
+          <p>Press <strong>Apply</strong> before calling in a flag. Each flag keeps its caller’s choices when another diver picks it up or reconnects. Changing your options affects future call-ins. A flag with all ten switches off can still be planted and picked up.</p>
+        </div>
       </section>
       <section id="controls">
         <h2>Controls</h2>
@@ -77,7 +84,7 @@
         <h2>Shield &amp; aura</h2>
         <div>
           <p>The shield has <strong>4,000 HP</strong>. Each diver within <strong>15 m</strong> adds <strong>100 HP/s</strong> of recharge, including the carrier. An empty radius gives zero; four divers give 400 HP/s. Recharge can resume 0.01 seconds after an ordinary hit. A broken shield needs 22.5 seconds.</p>
-          <p>When two or more divers are inside the same carried or planted flag’s radius, the square beside their stamina bars lights up. Everyone inside gains the passives, even with the shield lowered. Leaving the radius ends the bonuses, as does being the last diver inside.</p>
+          <p>When at least two divers are within 15 m of a carried or planted flag with an enabled passive, the square beside their stamina bars lights up. Everyone inside gains the enabled passives, even with the shield lowered. Leaving the radius ends that flag’s bonuses, as does being the last diver inside. When two divers qualify for overlapping auras, they receive the enabled passives from both flags. Each bonus applies once.</p>
           <details><summary>All seven aura passives</summary><ul>
             <li><strong>Siege Ready</strong> increases primary reload speed by 30%. Ammo capacity stays the same.</li>
             <li><strong>Oxygenator</strong> increases movement speed and makes slides faster and longer.</li>
